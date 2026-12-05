@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercice 7</title>
+</head>
+<body>
+    <script>
+        let d=new Date();
+        let jour =d.getDate();
+        let mois =d.getMonth();
+        let annee =d.getFullYear();
+        let h =d.getHours();
+        let m = d.getMinutes();
+        let s=d.getSeconds();
+        if(jour<10){
+            jour="0" + jour;
+        }
+        if(mois<10){
+            mois ="0" +mois;
+
+        }
+        if(h<10){
+            h="0"+h;
+
+        }
+        if (m<10){
+            m="0"+m;
+        }
+        if(s<10){
+            s="0"+s;
+        }
+        document.write("date: " +jour+"/"+mois+"/"+annee);
+        document.write("<br>");
+        document.write("Heure: " +h +":" +m +":" +s);
+    </script>
+    
+</body>
+</html>

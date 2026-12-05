@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercice 8</title>
+</head>
+<body>
+    <script>
+        let D=new Date();
+        let jj=D.getDate();
+        let mm=D.getMonth();
+        let yy=D.getFullYear();
+        let T1=["Dimanche","Lundi","Mardi","Mercredi","Jeudi","Vendredi","Samedi"];
+        let T2=["Janvier","Février","Mars","Avril","Mai","Juin","Juillet","Août","Septembre","Octobre","Novembre","Decembre"];
+        let DD= D.getDay();
+        let jour=T1[DD];
+        let mois=T2[mm];
+        document.write(jour+" "+mois+" "+yy+"<br>");
+    </script>
+    
+</body>
+</html>
